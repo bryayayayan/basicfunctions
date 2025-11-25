@@ -2,6 +2,16 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Original colors -->
     <color name="blue">#6FE6FC</color>
     <color name="blue2">#A6F1E0</color>
+
+    <!-- New UI colors -->
+    <color name="background_dark">#0A1928</color>
+    <color name="primary">#00BFFF</color>
+    <color name="primary_dark">#009ACD</color>
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="edittext_background">#26FFFFFF</color>
 </resources>

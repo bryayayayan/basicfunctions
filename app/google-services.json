@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "59876832956",
+    "project_id": "formenterafirestoreauth",
+    "storage_bucket": "formenterafirestoreauth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59876832956:android:46f84309a250f329f702b9",
+        "android_client_info": {
+          "package_name": "com.example.aactivity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQX3Q-kiTdruXqztiN1Ad1EMgpfV5guDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
